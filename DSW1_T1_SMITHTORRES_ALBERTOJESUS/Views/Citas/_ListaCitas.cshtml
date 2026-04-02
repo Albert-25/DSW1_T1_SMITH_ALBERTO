@@ -1,0 +1,44 @@
+@model List<DSW1_T1_SMITHTORRES_ALBERTOJESUS.Models.Cita>
+
+<h5 class="mt-4">Listado de Citas Registradas</h5>
+
+@if (Model != null && Model.Any())
+{
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover table-sm">
+            <thead class="table-dark">
+                <tr>
+                    <th>ID Cita</th>
+                    <th>Fecha</th>
+                    <th>Hora</th>
+                    <th>Paciente</th>
+                    <th>Médico</th>
+                    <th>Costo (S/.)</th>
+                    <th>Estado</th>
+                    <th>Control</th>
+                    <th>Observación</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var cita in Model)
+                {
+                    <tr>
+                        <td>@cita.IdCita</td>
+                        <td>@cita.FecCita.ToString("dd/MM/yyyy")</td>
+                        <td>@cita.HoraCita.ToString("HH:mm")</td>
+                        <td>@cita.NomPaciente</td>
+                        <td>@cita.NomMedico</td>
+                        <td>@cita.CostoConsulta.ToString("N2")</td>
+                        <td>@cita.Estado</td>
+                        <td>@(cita.EsControl ? "Sí" : "No")</td>
+                        <td>@cita.Observacion</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+else
+{
+    <div class="alert alert-info">No hay citas registradas.</div>
+}

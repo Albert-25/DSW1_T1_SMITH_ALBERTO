@@ -1,0 +1,46 @@
+## Build outputs
+bin/
+obj/
+
+## .NET user secrets
+*.user
+*.userosspecific
+
+## Visual Studio / VS Code
+.vs/
+.vscode/
+*.suo
+*.user
+*.userprefs
+*.sln.docstates
+
+## NuGet packages
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## ASP.NET
+wwwroot/lib/
+
+## Logs
+logs/
+*.log
+
+## Runtime data
+*.pid
+*.seed
+
+## Environment / secrets
+appsettings.Development.json
+*.pfx
+*.key
+.env
+
+## OS files
+.DS_Store
+Thumbs.db
+desktop.ini
